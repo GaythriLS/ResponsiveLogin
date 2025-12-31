@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResponsiveLogin - Sign Up</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="form-box">
+            <h2>Create Your Account</h2>
+
+            <form id="signupForm">
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullname" placeholder="John Doe" />
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="example@mail.com" />
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="text" id="phone" placeholder="10-digit number" />
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>Location / City</label>
+                    <input type="text" id="city" placeholder="Chennai" />
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="8+ characters" />
+                        <i class="fa-solid fa-eye toggle-password" onclick="togglePassword('password', this)"></i>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <label>Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="confirm-password" placeholder="Re-enter password" />
+                        <i class="fa-solid fa-eye toggle-password" onclick="togglePassword('confirm-password', this)"></i>
+                    </div>
+                    <small class="error-msg"></small>
+                </div>
+
+                <button type="submit" class="btn">Sign Up</button>
+
+                <p class="switch-page">
+                    Already have an account? <a href="SignIn.html">Sign In</a>
+                </p>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

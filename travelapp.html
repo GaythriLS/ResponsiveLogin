@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResponsiveLogin - Welcome</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <div class="landing-container">
+        <div class="landing-box">
+
+            <h1 class="landing-title">Welcome to ResponsiveLogin!</h1>
+
+            <p class="landing-subtext">You’re successfully signed in 🎉</p>
+
+            <div class="landing-info">
+                <h3>Your Travel Dashboard</h3>
+                <p>Explore beautiful places, discover new destinations, and enjoy a seamless tourism experience.</p>
+
+                <ul class="features-list">
+                    <li>✔ View Trending Tourist Spots</li>
+                    <li>✔ Check Nearby Attractions</li>
+                    <li>✔ Save Places to Your Wishlist</li>
+                    <li>✔ Get Instant Weather Updates</li>
+                </ul>
+            </div>
+
+            <button onclick="logout()" class="btn">Logout</button>
+
+        </div>
+    </div>
+
+    <script>
+        function logout() {
+            window.location.href = "SignIn.html";
+        }
+    </script>
+
+</body>
+</html>
